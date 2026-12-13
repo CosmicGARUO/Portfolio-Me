@@ -3,7 +3,6 @@ import { AnimatePresence, m } from 'framer-motion'
 import { Menu, X } from 'lucide-react'
 import { navLinks, profile } from '../data/profile'
 import { useActiveSection } from '../hooks/useActiveSection'
-import Logo from './Logo'
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
@@ -38,24 +37,27 @@ export default function Navbar() {
             : 'border-transparent'
         }`}
       >
-        <div className="flex items-center justify-between lg:grid lg:grid-cols-[1fr_auto_1fr]">
-          <a href="#home" aria-label={`${profile.name}, home`} className="w-fit rounded-lg p-1">
-            <Logo className="h-7" />
+        <div className="flex items-center justify-between lg:grid lg:grid-cols-[1fr_auto_1fr] lg:gap-5">
+          <a href="#home" aria-label={`${profile.name}, home`} className="w-fit rounded-full">
+            {/* Gradient ring around the profile photo */}
+            <span className="block size-12 rounded-full bg-linear-to-br from-mint via-lavender to-pink p-0.5 shadow-[0_0_22px_-4px_rgb(185_166_255/0.8)]">
+              <img src={profile.photoUrl} alt="" width="256" height="256" className="size-full rounded-full bg-white object-cover" />
+            </span>
           </a>
 
-          <ul className="hidden items-center gap-1 text-[0.95rem] font-medium lg:flex">
+          <ul className="hidden items-center gap-1 font-line text-[0.85rem] font-semibold lg:flex">
             {navLinks.map(({ id, label }) => (
               <li key={id}>
                 <a
                   href={`#${id}`}
                   aria-current={active === id ? 'true' : undefined}
-                  className={`relative block rounded-lg px-3.5 py-2 ${linkClass(id)}`}
+                  className={`relative block rounded-lg px-2.5 py-2 xl:px-3.5 ${linkClass(id)}`}
                 >
                   {label}
                   {active === id && (
                     <m.span
                       layoutId="nav-active"
-                      className="absolute inset-x-3.5 bottom-0.5 h-0.5 rounded-full bg-linear-to-r from-mint via-lavender to-pink"
+                      className="absolute inset-x-2.5 xl:inset-x-3.5 bottom-0.5 h-0.5 rounded-full bg-linear-to-r from-mint via-lavender to-pink"
                       transition={{ type: 'spring', stiffness: 380, damping: 32 }}
                     />
                   )}
@@ -69,7 +71,7 @@ export default function Navbar() {
               href={profile.resumeUrl}
               target="_blank"
               rel="noreferrer"
-              className="hidden rounded-lg px-1 py-2 text-[0.95rem] font-medium text-[#c3c3d3] transition-colors hover:text-white lg:block"
+              className="hidden rounded-lg px-1 py-2 font-line text-[0.85rem] font-semibold text-[#c3c3d3] transition-colors hover:text-white lg:block"
             >
               Resume
             </a>
@@ -99,7 +101,7 @@ export default function Navbar() {
               exit={{ height: 0, opacity: 0 }}
               transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
             >
-              <ul className="mt-2 border-t border-white/10 py-2 text-lg font-medium">
+              <ul className="mt-2 border-t border-white/10 py-2 font-line text-lg font-semibold">
                 {navLinks.map(({ id, label }) => (
                   <li key={id}>
                     <a href={`#${id}`} onClick={() => setOpen(false)} className={`block rounded-lg px-3 py-3 ${linkClass(id)}`}>

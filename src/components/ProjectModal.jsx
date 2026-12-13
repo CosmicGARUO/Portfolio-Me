@@ -59,7 +59,7 @@ export default function ProjectModal({ project, onClose }) {
           </div>
           <ProjectImage project={project} className="aspect-[2/1] w-full border-b border-white/10" />
           <div className="p-6 sm:p-9">
-            <h2 id="modal-title" className="text-3xl font-semibold tracking-tight">{project.name}</h2>
+            <h2 id="modal-title" className="text-3xl font-normal">{project.name}</h2>
             <p className="mt-2 text-lg text-[#d4d4e2]">{project.subtitle}</p>
             <p className="mt-4 font-medium text-lavender">{project.role}</p>
             <p className="mt-1 text-sm text-muted">{project.context}</p>

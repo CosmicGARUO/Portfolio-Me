@@ -7,7 +7,7 @@ export default function About() {
   return (
     <section id="about" className="px-5 pb-14 pt-20 sm:px-10 lg:px-14 lg:pt-28">
       <Reveal>
-        <h2 className="text-4xl font-semibold tracking-[-0.03em] sm:text-5xl">About</h2>
+        <h2 className="text-4xl font-normal sm:text-5xl">About</h2>
       </Reveal>
       <div className="mt-10 grid gap-8 lg:grid-cols-2 lg:gap-16">
         <Reveal>

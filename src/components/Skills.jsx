@@ -42,7 +42,7 @@ export default function Skills({ onOpen }) {
   return (
     <section id="skills" className="px-5 py-20 sm:px-10 lg:px-14 lg:py-28">
       <Reveal>
-        <h2 className="text-4xl font-semibold tracking-[-0.03em] sm:text-5xl">Skills</h2>
+        <h2 className="text-4xl font-normal sm:text-5xl">Skills</h2>
         <p className="mt-4 max-w-xl text-lg text-muted">
           Hover or tap a purple skill to see which projects used it.
         </p>
@@ -70,7 +70,7 @@ export default function Skills({ onOpen }) {
                           : 'border-white/10 bg-white/4 hover:border-white/30'
                     }`}
                   >
-                    <span className="block text-sm font-semibold lg:text-base">{p.name}</span>
+                    <span className="block font-line text-xs font-semibold sm:text-sm lg:text-base">{p.name}</span>
                     <span className="mt-0.5 hidden text-sm text-muted lg:block">{p.categories.join(', ')}</span>
                   </button>
                 </li>
@@ -82,7 +82,7 @@ export default function Skills({ onOpen }) {
         <div className="space-y-9">
           {skillGroups.map((g) => (
             <Reveal key={g.title}>
-              <h3 className="text-base font-medium text-muted">{g.title}</h3>
+              <h3 className="text-base font-semibold text-muted">{g.title}</h3>
               <ul className="mt-3 flex flex-wrap gap-2.5">
                 {g.skills.map((s) => (
                   <li key={s}><Chip skill={s} active={active === s} onActive={setActive} /></li>

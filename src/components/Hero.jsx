@@ -101,7 +101,7 @@ export default function Hero({ onChat, onChatIntent }) {
 
       <div className="grid items-center gap-14 lg:grid-cols-[1.25fr_1fr] lg:gap-16">
         <div className="rise relative z-10 order-2 text-center lg:order-1 lg:text-left">
-          <h1 className="text-[clamp(2.35rem,4.55vw,4.1rem)] font-semibold leading-[1.08] tracking-[-0.04em]">
+          <h1 className="text-[clamp(1.4rem,6.6vw,2.6rem)] font-normal leading-[1.32] sm:text-[clamp(2rem,5.2vw,2.6rem)] lg:text-[clamp(1.8rem,2.8vw,2.45rem)]">
             {profile.name},{' '}
             <span className="sm:block">
               <span className="text-iridescent">{profile.heroHighlight}</span>
@@ -132,7 +132,7 @@ export default function Hero({ onChat, onChatIntent }) {
             onClick={onChat}
             onPointerEnter={onChatIntent}
             onFocus={onChatIntent}
-            className="btn-holo mt-9 rounded-2xl px-8 py-5 text-base tracking-wide"
+            className="btn-holo mt-9 whitespace-nowrap rounded-2xl px-6 py-5 text-[clamp(0.7rem,3.5vw,0.875rem)] sm:px-8 sm:text-base"
           >
             START CONVERSATION
           </button>

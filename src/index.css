@@ -1,7 +1,23 @@
 @import 'tailwindcss';
 @import '@fontsource-variable/inter/wght.css';
 
+/* Line-drawn display font. Capitals only: lowercase text shows as capitals.
+   Any character it lacks falls back to Inter. */
+@font-face {
+  font-family: 'KO Line';
+  src: url('./assets/fonts/ko-line-400.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'KO Line';
+  src: url('./assets/fonts/ko-line-600.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
+
 @theme {
+  --font-line: 'KO Line', 'Inter Variable', sans-serif;
   --font-sans: 'Inter Variable', system-ui, sans-serif;
   --color-ink: #0a0a12;
   --color-panel: #0d0b1a;
@@ -40,6 +56,7 @@
     outline-offset: 3px;
   }
   h1, h2, h3 {
+    font-family: var(--font-line);
     text-wrap: balance;
   }
   p {
@@ -74,7 +91,7 @@
 }
 
 @utility btn-holo {
-  @apply bg-holo inline-flex items-center justify-center font-semibold text-[#120f22];
+  @apply bg-holo font-line inline-flex items-center justify-center font-semibold text-[#120f22];
   border: 1px solid rgb(255 255 255 / 0.45);
   box-shadow: 0 8px 34px -8px rgb(185 130 255 / 0.55);
   transition: transform 0.25s var(--ease-out-soft), box-shadow 0.25s, filter 0.25s;

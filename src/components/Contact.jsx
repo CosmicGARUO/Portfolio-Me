@@ -30,7 +30,7 @@ export default function Contact() {
     <section id="contact" className="px-5 py-20 sm:px-10 lg:px-14 lg:py-28">
       <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
         <Reveal>
-          <h2 className="text-4xl font-semibold tracking-[-0.03em] sm:text-5xl">
+          <h2 className="text-4xl font-normal sm:text-5xl">
             Let's <span className="text-iridescent">work together</span>
           </h2>
           <p className="mt-5 max-w-md text-lg leading-relaxed text-muted">

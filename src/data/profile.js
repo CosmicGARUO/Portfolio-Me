@@ -23,6 +23,7 @@ export const profile = {
   ],
   location: 'Lapu-Lapu City, Cebu, Philippines',
   email: 'kimandrie65@gmail.com',
+  photoUrl: '/profile.webp', // navbar photo, saved in public/
   resumeUrl: '/resume.pdf', // put the file at public/resume.pdf
   about: [
     "I'm a fourth-year BSIT student at the University of Cebu – Lapu-Lapu and Mandaue (UCLM) with hands-on experience in web, mobile, and IoT projects.",

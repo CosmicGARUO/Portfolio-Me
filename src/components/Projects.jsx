@@ -36,7 +36,7 @@ function ProjectCard({ project, onOpen }) {
         <ProjectImage project={project} className="aspect-[2/1] w-full border-b border-white/10" />
         <div className="flex flex-1 flex-col p-6">
           <div className="flex items-start justify-between gap-4">
-            <h3 className="text-2xl font-semibold tracking-tight">
+            <h3 className="text-xl font-semibold sm:text-2xl">
               <button
                 type="button"
                 onClick={() => onOpen(project)}
@@ -72,7 +72,7 @@ export default function Projects({ onOpen }) {
   return (
     <section id="projects" className="px-5 py-20 sm:px-10 lg:px-14 lg:py-28">
       <Reveal className="flex flex-wrap items-end justify-between gap-6">
-        <h2 className="text-4xl font-semibold tracking-[-0.03em] sm:text-5xl">Projects</h2>
+        <h2 className="text-4xl font-normal sm:text-5xl">Projects</h2>
         <div role="group" aria-label="Filter projects by type" className="flex gap-1 rounded-xl border border-white/10 bg-white/4 p-1">
           {projectFilters.map((f) => (
             <button

@@ -4,15 +4,15 @@ import Reveal from './Reveal'
 
 export default function Education() {
   return (
-    <section id="education" data-nav="about" className="px-5 pb-20 pt-10 sm:px-10 lg:px-14 lg:pb-28">
+    <section id="education" data-nav="about" className="scroll-mt-20 px-5 pb-20 pt-10 sm:px-10 lg:px-14 lg:pb-28">
       <Reveal>
-        <h2 className="text-3xl font-semibold tracking-[-0.03em]">Education and certification</h2>
+        <h2 className="text-3xl font-normal">Education and certification</h2>
       </Reveal>
       <div className="mt-8 divide-y divide-white/10 border-y border-white/10">
         {education.map((e) => (
           <Reveal key={e.school} className="grid gap-3 py-8 lg:grid-cols-2 lg:gap-16">
             <div>
-              <h3 className="text-wrap text-xl font-semibold tracking-tight">{e.school}</h3>
+              <h3 className="text-wrap text-xl font-semibold leading-snug">{e.school}</h3>
               <p className="mt-2 text-muted">{e.period}</p>
             </div>
             <div>
